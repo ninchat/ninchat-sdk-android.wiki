@@ -13,9 +13,11 @@ val ninchatSession = builder.create()
 
 Additional build-time configuration parameter(s) can be passed for more advanced uses.
 
-- Pass Ninchat configuration ( `NinchatConfiguration` )
+- [Pass Ninchat configuration](https://github.com/somia/ninchat-sdk-android/wiki/NinchatConfiguration)
+    ```kotlin
+    builder.setConfiguration(ninchatConfiguration)
+    ```
 - Set SDK event listener(s) ( `NinchatSDKEventListener` )
 - Set SDK log listener(s) ( `NinchatSDKLogListener` )
 - Set existing session credentials to resume a session ( `NinchatSessionCredentials` )
 - Set a list of preferred environments ( Array<String> )
-
