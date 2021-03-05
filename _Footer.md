@@ -1,2 +1,4 @@
+<img align="left" width="80" height="80" src="https://ninchat.com/asset/welcome/ninchat-logo-39x44.png">
 
-_Next_ - [Installation](https://github.com/somia/ninchat-sdk-android/wiki/Installation)
+### [Ninchat](https://ninchat.com/)
+
