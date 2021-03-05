@@ -1,1 +1,1 @@
-- Home
+- [Home](https://github.com/somia/ninchat-sdk-android/wiki)
