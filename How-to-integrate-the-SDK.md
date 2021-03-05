@@ -17,7 +17,10 @@ Additional build-time configuration parameter(s) can be passed for more advanced
     ```kotlin
     builder.setConfiguration(ninchatConfiguration)
     ```
-- Set SDK event listener(s) ( `NinchatSDKEventListener` )
+- [Set SDK event listener(s)](https://github.com/somia/ninchat-sdk-android/wiki/NinchatSDKEventListener)
+    ```kotlin
+    builder.setEventListener(eventListener)
+    ```
 - Set SDK log listener(s) ( `NinchatSDKLogListener` )
 - Set existing session credentials to resume a session ( `NinchatSessionCredentials` )
 - Set a list of preferred environments ( Array<String> )
