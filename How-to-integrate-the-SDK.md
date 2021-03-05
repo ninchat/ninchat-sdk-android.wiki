@@ -1,0 +1,21 @@
+In order to use the SDK you need to create an instance of the `NinchatSession` class with the help of `NinchatSession.Builder`. 
+`NinchatSession` takes two mandatory parameters
+
+ - application context
+ - configuration key
+
+```kotlin
+import com.ninchat.sdk.NinchatSession;
+...
+val builder = NinchatSession.Builder(applicationContext, configurationKey)
+val ninchatSession = builder.create()
+```
+
+Additional build-time configuration parameter(s) can be passed for more advanced uses.
+
+- Pass Ninchat configuration ( `NinchatConfiguration` )
+- Set SDK event listener(s) ( `NinchatSDKEventListener` )
+- Set SDK log listener(s) ( `NinchatSDKLogListener` )
+- Set existing session credentials to resume a session ( `NinchatSessionCredentials` )
+- Set a list of preferred environments ( Array<String> )
+
