@@ -3,3 +3,5 @@
 - [How to integrate the SDK](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK)
   - [NinchatConfiguration](https://github.com/somia/ninchat-sdk-android/wiki/NinchatConfiguration)
   - [NinchatSDKEventListener](https://github.com/somia/ninchat-sdk-android/wiki/NinchatSDKEventListener)
+  - [NinchatSDKLogListener](https://github.com/somia/ninchat-sdk-android/wiki/NinchatSDKLogListener)
+ 
