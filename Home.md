@@ -6,3 +6,6 @@ This document describes integrating the Ninchat Android SDK into an Android appl
 Ninchat also has an iOS SDK and it is available here 
  - [Ninchat iOS Swift SDK](https://github.com/somia/ninchat-sdk-ios-swift/wiki)
 
+<p align='right'>
+  <a align="right" width=100 height=100 href="https://github.com/somia/ninchat-sdk-android/wiki/Installation"> Next </a>
+</p>
