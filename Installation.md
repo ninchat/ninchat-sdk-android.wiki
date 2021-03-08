@@ -14,3 +14,6 @@
 
 - [More about the API level and code name](https://source.android.com/setup/start/build-numbers)
 
+<p align='right'>
+  <a align="right" width=100 height=100 href="https://github.com/somia/ninchat-sdk-android/wiki/Installation"> Next </a>
+</p>
