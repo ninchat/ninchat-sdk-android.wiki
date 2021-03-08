@@ -63,11 +63,12 @@ By default, the request code parameter is NinchatSession NINCHAT_SESSION_REQUEST
 Alternatively, if the client knows the queue ID it wants to join, the SDK can be started by calling the start method with the queue ID (String):
 
 
-Ninchat session can optionally be started with
+- ### <a name="optionalparameters"></a>Optional parameters
+    Ninchat session can optionally be started with
 
- - [Start session with metadata](https://github.com/somia/ninchat-sdk-android/wiki/Start-session-with-metadata)
-  
- - Start a session with given queue. These methods open the SDK directly to the queueing view for that given queue.
-    ```kotlin
-    session.start(activity, queueId);
-    session.start(activity, requestCode, queueId);
+    - [Start session with metadata](https://github.com/somia/ninchat-sdk-android/wiki/Start-session-with-metadata)
+    
+    - Start a session with given queue. These methods open the SDK directly to the queueing view for that given queue.
+        ```kotlin
+        session.start(activity, queueId);
+        session.start(activity, requestCode, queueId);
