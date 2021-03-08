@@ -7,3 +7,4 @@
         - [NinchatSDKLogListener](https://github.com/somia/ninchat-sdk-android/wiki/NinchatSDKLogListener)
         - [Resume a session](https://github.com/somia/ninchat-sdk-android/wiki/Resume-a-session)
         - [Set preferred Environment](https://github.com/somia/ninchat-sdk-android/wiki/Set-preferred-Environment)
+    - [Starting the API client](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#starting-the-api-client)
