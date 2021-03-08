@@ -1,21 +1,20 @@
 
 The `NinchatSession` class has a setter for audience metadata (i.e. user information).  It's specified as a `com.ninchat.client.Props` object:
 
-```kotlin
-val metadata = Props()
-metadata.setString("Significant Information", 'some string value');
-...
-ninchatSession.setAudienceMetadata(metadata)
-```
-
-
-- We can also set Pre Audience Auestionnaire answer(s) in metadata
+- **Plain metadata**
+    ```kotlin
+    val metadata = Props()
+    metadata.setString("Significant Information", 'some string value');
+    ...
+    ninchatSession.setAudienceMetadata(metadata)
+    ```
+- We can also set **Pre Audience Auestionnaire answer(s)** in metadata
     ```kotlin
     val answers = Props()
     answers.setBool("some_answer_key", true)
     metadata.setObject("pre_answers", answers)
     ```
-- Ninchat also support setting secure metadata. To set secure metadata, the key name needs to be as `secure`
+- **Ninchat also support setting secure metadata**. To set secure metadata, the key name needs to be as `secure`
     ```kotlin
     metadata.setString("secure", secureMetadata);
     ```
