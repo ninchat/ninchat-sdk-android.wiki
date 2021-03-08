@@ -74,4 +74,4 @@ Alternatively, if the client knows the queue ID it wants to join, the SDK can be
         session.start(activity, requestCode, queueId);
 
 - ### <a name="lowlevelapi"></a>Low-level API access
-   The SDK exposes the low-level communication interface with the method `getSession()` in the `NinchatSession` class. The host app may use this object to communicate to the server, bypassing the SDK logic. [Access more details](https://github.com/somia/ninchat-sdk-android/wiki/Low-level-API-access)
+   The SDK exposes the low-level communication interface with the method `getSession()` in the `NinchatSession` class. The host app may use this object to communicate to the server, bypassing the SDK logic. [:book: More Details](https://github.com/somia/ninchat-sdk-android/wiki/Low-level-API-access)
