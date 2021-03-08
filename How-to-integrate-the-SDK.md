@@ -25,5 +25,8 @@ Additional build-time configuration parameter(s) can be passed for more advanced
   ```kotlin
     builder.setLogListener(logListener)
     ```
-- Set existing session credentials to resume a session ( `NinchatSessionCredentials` )
+- [Set existing session credentials to resume a session](https://github.com/somia/ninchat-sdk-android/wiki/Resume-a-session)
+  ```kotlin
+    builder.setSessionCredentials(sessionCredentials)
+    ```
 - Set a list of preferred environments ( Array<String> )
