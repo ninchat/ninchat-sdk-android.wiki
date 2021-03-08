@@ -66,9 +66,9 @@ Alternatively, if the client knows the queue ID it wants to join, the SDK can be
 - ### <a name="optionalparameters"></a>Optional parameters
     Ninchat session can optionally be started with
 
-    - [Start session with metadata](https://github.com/somia/ninchat-sdk-android/wiki/Start-session-with-metadata)
+    - <a name="with_metadata"></a> [Start session with metadata](https://github.com/somia/ninchat-sdk-android/wiki/Start-session-with-metadata)
     
-    - Start a session with given queue. These methods open the SDK directly to the queueing view for that given queue.
+    - <a name="with_queue"></a>Start a session with given queue. These methods open the SDK directly to the queueing view for that given queue.
         ```kotlin
         session.start(activity, queueId);
         session.start(activity, requestCode, queueId);
