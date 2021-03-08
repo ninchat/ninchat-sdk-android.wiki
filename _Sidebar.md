@@ -9,4 +9,6 @@
         - [Set preferred Environment](https://github.com/somia/ninchat-sdk-android/wiki/Set-preferred-Environment)
     - [Starting the API client](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#starting-the-api-client)
         - [Optional parameters](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#optional-parameters)
+          - [With Metadata](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#with_metadata)
+          - [With Queue](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#with_queue)
         - [Low-level API access](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#low-level-api-access)
