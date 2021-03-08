@@ -1,3 +1,7 @@
+### Creating the API client
+
+***
+
 In order to use the SDK you need to create an instance of the `NinchatSession` class with the help of `NinchatSession.Builder`. 
 `NinchatSession` takes two mandatory parameters
 
@@ -33,3 +37,7 @@ Additional build-time configuration parameter(s) can be passed for more advanced
     ```kotlin
     builder.setPreferredEnvironments(listOf("my_preferred_env").toTypedArray())
     ```
+
+### Starting the API client
+
+***
