@@ -8,7 +8,7 @@ The `NinchatSession` class has a setter for audience metadata (i.e. user informa
     ...
     ninchatSession.setAudienceMetadata(metadata)
     ```
-- We can also set **Pre Audience Auestionnaire answer(s)** in metadata
+- We can also set **Pre Audience Questionnaire answer(s)** in metadata
     ```kotlin
     val answers = Props()
     answers.setBool("some_answer_key", true)
