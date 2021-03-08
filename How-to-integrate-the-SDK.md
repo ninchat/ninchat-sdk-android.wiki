@@ -57,3 +57,17 @@ If there be any issues with the SDK init, the `NinchatSDKEventListener`'s `onSes
 
 As of 0.5.0 `onSessionInitiated` will return a `NinchatSessionCredentials` object which client should store in case the app crashes/process is killed. When passing this object to `NinchatSession` constructor the previous session will be opened. If `null` is passed a new session will be opened. If the session is not valid `onSessionInitFailed` will be called and the saved object should be cleared. Saved object should also be cleared every time `onActivityResult` is invoked.
 
+
+By default, the request code parameter is NinchatSession NINCHAT_SESSION_REQUEST_CODE. The calling activity can observe the result of the SDK opening by checking the result code in its onActivityResult method for the selected request code. If the SDK has joined a queue, the result code will be Activity.RESULT_OK while in the other cases it will be Activity.RESULT_CANCELLED.
+
+Alternatively, if the client knows the queue ID it wants to join, the SDK can be started by calling the start method with the queue ID (String):
+
+
+Ninchat session can optionally be started with
+
+ - [Start session with metadata](https://github.com/somia/ninchat-sdk-android/wiki/Start-session-with-metadata)
+  
+ - Start a session with given queue. These methods open the SDK directly to the queueing view for that given queue.
+    ```kotlin
+    session.start(activity, queueId);
+    session.start(activity, requestCode, queueId);
