@@ -7,3 +7,6 @@
   - [Resume a session](https://github.com/somia/ninchat-sdk-android/wiki/Resume-a-session)
   - [Set preferred Environment](https://github.com/somia/ninchat-sdk-android/wiki/Set-preferred-Environment)
  
+<p align='right'>
+  <a align="right" width=100 height=100 href="https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK"> Next </a>
+</p>
