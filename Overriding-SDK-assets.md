@@ -6,4 +6,4 @@
 
 - #### Colors
 
-   In addition, the application can override colors used in the SDK. The colors need to be defined in the application's values using (one, many, or all of). (More details)[]
+   In addition, the application can override colors used in the SDK. The colors need to be defined in the application's values using (one, many, or all of). [:book: - More details](https://github.com/somia/ninchat-sdk-android/wiki/Color)
