@@ -15,3 +15,6 @@
 - [Overriding SDK assets](https://github.com/somia/ninchat-sdk-android/wiki/Overriding-SDK-assets)
     - [Images and animations](https://github.com/somia/ninchat-sdk-android/wiki/Overriding-SDK-assets#images-and-animations)
     - [Colors](https://github.com/somia/ninchat-sdk-android/wiki/Overriding-SDK-assets#colors)
+- [Building the Go library](https://github.com/somia/ninchat-sdk-android/wiki/Building-the-Go-library)
+- [Building SDK .aar](https://github.com/somia/ninchat-sdk-android/wiki/Building-SDK-.aar)
+- [Contact Us](https://github.com/somia/ninchat-sdk-android/wiki/Contact)
