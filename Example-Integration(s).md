@@ -143,3 +143,7 @@ ninchatSession.start(this)
 // if we want to use a specific queue instead of starting without a queue
 // ninchatSession.start(this, 1024, getString(R.string.ninchat_queue));
 ```
+
+<p align='right'>
+  <a align="right" width=100 height=100 href="https://github.com/somia/ninchat-sdk-android/wiki/Building-the-Go-library"> Next </a>
+</p>
