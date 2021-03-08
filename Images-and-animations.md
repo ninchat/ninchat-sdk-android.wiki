@@ -12,7 +12,7 @@
 | ninchat_chat_bubble_left              | Background for left side chat bubble (first message) | Must be a scalable image, like a [9-patch image](https://developer.android.com/studio/write/draw9patch), as it needs to stretch. |
 | ninchat_chat_bubble_left_repeated              | Background for left side chat bubble (serial message) | Must be a scalable image, like a [9-patch image](https://developer.android.com/studio/write/draw9patch), as it needs to stretch. |
 | ninchat_chat_bubble_right              | Background for right side chat bubble (first message) | Must be a scalable image, like a [9-patch image](https://developer.android.com/studio/write/draw9patch), as it needs to stretch. |
-| .ninchat_chat_bubble_right_repeated              | Background for right side chat bubble (serial message) | Must be a scalable image, like a [9-patch image](https://developer.android.com/studio/write/draw9patch), as it needs to stretch. |
+| ninchat_chat_bubble_right_repeated              | Background for right side chat bubble (serial message) | Must be a scalable image, like a [9-patch image](https://developer.android.com/studio/write/draw9patch), as it needs to stretch. |
 | ninchat_chat_avatar_right   | Placeholder avatar icon for my messages. |  |
 | ninchat_chat_avatar_left   | Placeholder avatar icon for others' messages. |  |
 | ninchat_icon_chat_play_video   | Play icon for videos |  |
