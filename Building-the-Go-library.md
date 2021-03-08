@@ -1,5 +1,3 @@
-## Building the Go library
-
 ### Prerequisites
 
 You need to have Go installed to build the library. Furthermore, you need to install gomobile and websocket too.
