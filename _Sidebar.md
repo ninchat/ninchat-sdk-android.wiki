@@ -5,4 +5,5 @@
   - [NinchatSDKEventListener](https://github.com/somia/ninchat-sdk-android/wiki/NinchatSDKEventListener)
   - [NinchatSDKLogListener](https://github.com/somia/ninchat-sdk-android/wiki/NinchatSDKLogListener)
   - [Resume a session](https://github.com/somia/ninchat-sdk-android/wiki/Resume-a-session)
+  - [Set preferred Environment](https://github.com/somia/ninchat-sdk-android/wiki/Set-preferred-Environment)
  
