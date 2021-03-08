@@ -29,4 +29,7 @@ Additional build-time configuration parameter(s) can be passed for more advanced
     ```kotlin
     builder.setSessionCredentials(sessionCredentials)
     ```
-- Set a list of preferred environments ( Array<String> )
+- [Set a list of preferred environments](https://github.com/somia/ninchat-sdk-android/wiki/Set-preferred-Environment)
+    ```kotlin
+    builder.setPreferredEnvironments(listOf("my_preferred_env").toTypedArray())
+    ```
