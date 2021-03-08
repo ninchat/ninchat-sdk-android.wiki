@@ -7,3 +7,7 @@
 - #### Colors
 
    In addition, the application can override colors used in the SDK. The colors need to be defined in the application's values using (one, many, or all of). [:book: - More details](https://github.com/somia/ninchat-sdk-android/wiki/Color)
+
+<p align='right'>
+  <a align="right" width=100 height=100 href="https://github.com/somia/ninchat-sdk-android/wiki/Example-Integration(s)"> Next </a>
+</p>
