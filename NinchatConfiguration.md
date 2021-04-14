@@ -32,7 +32,6 @@ builder.setNinchatChatBackground(R.drawable.our_new_background_asset)
 val ninchatConfiguration = builder.create()
 ```
 
+- Example of assets files
 
-<p align="center">
-  <img src="https://imgur.com/AN20G5U" width="350" title="hover text">
-</p>
+<img width="582" alt="Screenshot 2021-04-14 at 13 25 37" src="https://user-images.githubusercontent.com/1187721/114698929-51b4fb00-9d28-11eb-815d-e0105f44cd20.png">
