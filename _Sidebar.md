@@ -3,6 +3,8 @@
 - [How to integrate the SDK](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK)
     - [Creating the API client](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#creating-the-api-client)
         - [NinchatConfiguration](https://github.com/somia/ninchat-sdk-android/wiki/NinchatConfiguration)
+          - [Add one time session bound user name](https://github.com/somia/ninchat-sdk-android/wiki/NinchatConfiguration#add-one-time-session-bound-user-name)
+          - [Provide session bound custom chat background](https://github.com/somia/ninchat-sdk-android/wiki/NinchatConfiguration#provide-session-bound-custom-chat-background)
         - [NinchatSDKEventListener](https://github.com/somia/ninchat-sdk-android/wiki/NinchatSDKEventListener)
         - [NinchatSDKLogListener](https://github.com/somia/ninchat-sdk-android/wiki/NinchatSDKLogListener)
         - [Resume a session](https://github.com/somia/ninchat-sdk-android/wiki/Resume-a-session)
