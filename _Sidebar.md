@@ -15,7 +15,7 @@
           - [With Queue](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#with_queue)
         - [Low-level API access](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#low-level-api-access)
 - [Overriding SDK assets](https://github.com/somia/ninchat-sdk-android/wiki/Overriding-SDK-assets)
-    - [Images and animations](https://github.com/somia/ninchat-sdk-android/wiki/Overriding-SDK-assets#images-and-animations)
+    - [Images and animations](https://github.com/somia/ninchat-sdk-android/wiki/Images-and-animations)
     - [Colors](https://github.com/somia/ninchat-sdk-android/wiki/Overriding-SDK-assets#colors)
 - [Example Integration ](https://github.com/somia/ninchat-sdk-android/wiki/Example-Integration(s))
 - [Building the Go library](https://github.com/somia/ninchat-sdk-android/wiki/Building-the-Go-library)
