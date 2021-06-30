@@ -3,7 +3,7 @@
 
 
 | Asset name  | Related UI control(s) | Notes |
-| :---- | :---- | ----- |
+| :---- | :------ | ---- |
 | ninchat_color_button_primary_text | Text on 'primary' buttons |  |
 | ninchat_color_button_secondary_text | Text on 'secondary' buttons |  |
 | ninchat_color_button_disable_text | Ninchat questionnaire Button text color when it is disabled |  |
