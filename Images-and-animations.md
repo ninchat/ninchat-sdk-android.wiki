@@ -5,11 +5,11 @@
 | ninchat_chat_background                    | Chat view's background image that gets tiled.                | The drawable **must** be a bitmap image.                     |
 | ninchat_chat_primary_button                | Background for the primary buttons.                          |                                                              |
 | ninchat_chat_secondary_button              | Background for the secondary buttons.                        |                                                              |
-| ninchat_chat_close_button                  | Background for bottom  'close chat' button in backlog/chat view. | Belongs to style component  `NinchatTheme.Button.Close.Chat` |
-| ninchat_close_button                       | Background for 'close chat' button in top right corner of backlog/chat view. | Belongs to style component  `NinchatTheme.Button.Close.Chat.Top` |
+| ninchat_chat_close_button                  | Background for 'close chat' button in top right corner of backlog/chat view. | Belongs to style component  `NinchatTheme.Button.Close.Chat.Top` |
+| ninchat_close_button                       | Background for bottom  'close chat' button in backlog/chat view. | Belongs to style component  `NinchatTheme.Button.Close.Chat` |
 | ninchat_titlebar_close_button              | Background for 'close chat' button for titlebar              | Belongs to style component  `NinchatTheme.Button.Close.Titlebar` |
-| ninchat_icon_chat_close_button             | Close icon in the bottom 'close chat' button in backlog/chat view | Belongs to style component  `NinchatTheme.Button.Close.Chat` |
-| ninchat_icon_close_button                  | Close icon in the 'close chat' button in top right corner of backlog/chat view | Belongs to style component  `NinchatTheme.Button.Close.Chat.Top` |
+| ninchat_icon_chat_close_button             | Close icon in the 'close chat' button in top right corner of backlog/chat view | Belongs to style component  `NinchatTheme.Button.Close.Chat.Top` |
+| ninchat_icon_close_button                  | Close icon in the bottom 'close chat' button in backlog/chat view | Belongs to style component  `NinchatTheme.Button.Close.Chat` |
 | ninchat_icon_titlebar_close_button         | Close icon in the 'close chat' for titlebar                  | Belongs to style component  `NinchatTheme.Button.Close.Titlebar` |
 | ninchat_icon_download                      | Download icon for images and videos.                         |                                                              |
 | ninchat_chat_bubble_left                   | Background for left side chat bubble (first message)         | Must be a scalable image, like a [9-patch image](https://developer.android.com/studio/write/draw9patch), as it needs to stretch. |
