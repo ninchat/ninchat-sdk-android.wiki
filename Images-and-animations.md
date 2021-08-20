@@ -12,6 +12,8 @@
 | ninchat_icon_chat_close_button             | Close icon in the 'close chat' button in top right corner of backlog/chat view | Belongs to style component  `NinchatTheme.Button.Close.Chat.Top` |
 | ninchat_icon_close_button                  | Close icon in the bottom 'close chat' button in backlog/chat view | Belongs to style component  `NinchatTheme.Button.Close.Chat` |
 | ninchat_icon_titlebar_close_button         | Close icon in the 'close chat' for titlebar                  | Belongs to style component  `NinchatTheme.Button.Close.Titlebar` |
+| ninchat_titlebar_text_placeholder          | Text placeholder background drawable in titlebar                        | Belongs to style component<br />`NinchatTheme.TitlebarPlaceholder` |
+| ninchat_titlebar_avatar_placeholder        | Icon/image placeholder drawable in titlebar                  |                                                              |
 | ninchat_icon_download                      | Download icon for images and videos.                         |                                                              |
 | ninchat_chat_bubble_left                   | Background for left side chat bubble (first message)         | Must be a scalable image, like a [9-patch image](https://developer.android.com/studio/write/draw9patch), as it needs to stretch. |
 | ninchat_chat_bubble_left_repeated          | Background for left side chat bubble (serial message)        | Must be a scalable image, like a [9-patch image](https://developer.android.com/studio/write/draw9patch), as it needs to stretch. |
