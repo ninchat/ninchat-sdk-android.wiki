@@ -7,6 +7,7 @@
 | ninchat_chat_secondary_button              | Background for the secondary buttons.                        |                                                              |
 | ninchat_chat_close_button                  | Background for 'close chat' button in top right corner of backlog/chat view. | Belongs to style component  `NinchatTheme.Button.Close.Chat.Top` |
 | ninchat_close_button                       | Background for bottom  'close chat' button in backlog/chat view. | Belongs to style component  `NinchatTheme.Button.Close.Chat` |
+| ninchat_close_button_width                 | Width of "close chat" in backlog/chat, and titlebar view     | You can use it to made a circle button. Setting a fixed for example 50dp width will make it a circled button |
 | ninchat_titlebar_close_button              | Background for 'close chat' button for titlebar              | Belongs to style component  `NinchatTheme.Button.Close.Titlebar` |
 | ninchat_icon_chat_close_button             | Close icon in the 'close chat' button in top right corner of backlog/chat view | Belongs to style component  `NinchatTheme.Button.Close.Chat.Top` |
 | ninchat_icon_close_button                  | Close icon in the bottom 'close chat' button in backlog/chat view | Belongs to style component  `NinchatTheme.Button.Close.Chat` |
