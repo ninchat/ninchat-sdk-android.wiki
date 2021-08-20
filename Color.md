@@ -34,6 +34,7 @@
 | ninchat_color_dropdown_unselected_text          | Ninchat questionnaire dropdown select item text color when the item is not selected |                                                              |
 | ninchat_color_checkbox_selected                 | Ninchat questionnaire checkbox item  color when the item is selected |                                                              |
 | ninchat_color_checkbox_unselected               | Ninchat questionnaire checkbox item  color when the item is not selected |                                                              |
-| ninchat_color_chat_close_button                 | Text color for 'close chat' button in top right corner of backlog/chat view. | Belongs to style component NinchatTheme.Button.Close.Chat.Top |
-| ninchat_color_close_button                      | Text color for bottom 'close chat' button in backlog/chat view. | Belongs to style component NinchatTheme.Button.Close.Chat    |
-| ninchat_color_titlebar_close_button             | Text color for 'close chat' button for titlebar              | Belongs to style component NinchatTheme.Button.Close.Titlebar |
+| ninchat_color_chat_close_button                 | Text color for 'close chat' button in top right corner of backlog/chat view. | Belongs to style component `NinchatTheme.Button.Close.Chat.Top` |
+| ninchat_color_close_button                      | Text color for bottom 'close chat' button in backlog/chat view. | Belongs to style component `NinchatTheme.Button.Close.Chat`  |
+| ninchat_color_titlebar_close_button             | Text color for 'close chat' button for titlebar              | Belongs to style component `NinchatTheme.Button.Close.Titlebar` |
+| ninchat_color_titlebar_agent_info               | Text color for titlebar text. Both agent name, and job title |                                                              |
