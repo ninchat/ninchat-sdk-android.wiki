@@ -38,3 +38,4 @@
 | ninchat_color_close_button                      | Text color for bottom 'close chat' button in backlog/chat view. | Belongs to style component `NinchatTheme.Button.Close.Chat`  |
 | ninchat_color_titlebar_close_button             | Text color for 'close chat' button for titlebar              | Belongs to style component `NinchatTheme.Button.Close.Titlebar` |
 | ninchat_color_titlebar_agent_info               | Text color for titlebar text. Both agent name, and job title |                                                              |
+| ninchat_color_titlebar_placeholder              | Titlebar placeholder color                                   | Both titlebar placeholder icon and placeholder text share the same color resource |
