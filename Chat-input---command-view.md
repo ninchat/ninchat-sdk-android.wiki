@@ -3,16 +3,15 @@
 * Chat input/command view is using the following style. We can extend or override the following style component and have our custom view. It is an android  `style` resource
   * `NinchatTheme.Backlog.CommandView`
 * Or we can use part of the style components to change partial view components
-  * Change the background. Android `drawable`  resource
+  * **Background**. Android `drawable`  resource
     * `ninchat_chat_command_input_text`
     * Background color. Android `color`  resource
       * `ninchat_color_chat_command_input_background`
     * Border color. Android `color`  resource
       * `ninchat_color_chat_command_input_border`
-  * Change the input text color. Android `color`  resource
+  * **Input text color**. Android `color`  resource
     * `ninchat_color_chat_command_input_text`
-  * Change the placeholder text color.  Android `color`  resource
+  * **Placeholder text color**.  Android `color`  resource
     * `ninchat_color_chat_command_input_text_placeholder`
-  * Ninchat SDK uses a default placeholder. If we want to override the placeholder text we can also do it by overriding the following resources.  Android `string`  resource
+  * **Placeholder text**. Ninchat SDK uses a default placeholder. If we want to override the placeholder text we can also do it by overriding the following resources.  Android `string`  resource
     * `ninchat_chat_command_input_text_placeholder_string`
-   
