@@ -15,6 +15,10 @@
 
 * Or we can use part of the style components to change partial view components
 
+  * **Background**. An Android `drawable` resource
+
+    * `ninchat_questionnaire_bot_view`
+
   * **Bot icon**. We can pass bot icon **URL** using **site config**. The default bot icon is an Android `drawable`  resource
 
     * `ninchat_chat_avatar_left`
@@ -23,7 +27,7 @@
 
   * **Bot name**
 
-    *  **Text color**. Android `color`  resource
+    * **Text color**. Android `color`  resource
 
       * `ninchat_color_questionnaire_bot_name_text`
 
