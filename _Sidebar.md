@@ -1,5 +1,4 @@
-[Home](https://github.com/somia/ninchat-sdk-android/wiki)
-
+* [Home](https://github.com/somia/ninchat-sdk-android/wiki)
 * [Installation](https://github.com/somia/ninchat-sdk-android/wiki/Installation)
 * [How to integrate the SDK](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK)
   - [Creating the API client](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#creating-the-api-client)
