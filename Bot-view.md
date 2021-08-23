@@ -32,7 +32,7 @@
 
       * `ninchat_color_questionnaire_bot_name_text`
 
-    * **Text Size**. Android `dimen` resource
+    * **Text Size**. Android `dimen` resource. SDK use `18sp` as the default value
 
       * `ninchat_questionnaire_bot_name_text_size`
 
