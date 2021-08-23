@@ -23,6 +23,7 @@
   - [Questionnaire Text view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Text-view)
   - [Questionnaire Dropdown view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Dropdown-view)
   - [Questionnaire Checkbox view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Checkbox-view)
+  - [Questionnaire Radio element view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-radio-element-view)
 * [Example Integration ](https://github.com/somia/ninchat-sdk-android/wiki/Example-Integration(s))
 * [Building the Go library](https://github.com/somia/ninchat-sdk-android/wiki/Building-the-Go-library)
 * [Building SDK .aar](https://github.com/somia/ninchat-sdk-android/wiki/Building-SDK-.aar)
