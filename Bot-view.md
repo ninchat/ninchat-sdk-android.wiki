@@ -2,6 +2,7 @@
 
 - bot icon
 - bot name
+- bot writing indicator
 - content(s)
 
 ##### Using these mention resource(s) an integration can change the view according to their design spec
@@ -15,7 +16,7 @@
 
 * Or we can use part of the style components to change partial view components
 
-  * **Background**. An Android `drawable` resource
+  * **Background**. Background of bot writing indicator. An Android `drawable` resource
 
     * `ninchat_questionnaire_bot_view`
 
