@@ -10,8 +10,6 @@
     * `ninchat_chat_info`
     * Border color. Android `color`  resource
       * `ninchat_color_chat_info_border`
-    * Border color. Android `color`  resource
-      * `ninchat_color_chat_command_input_border`
   * **Text color**. Android `color`  resource
     * `ninchat_color_info_text`
   * **Message icon**.  Android `drawable`  resource
