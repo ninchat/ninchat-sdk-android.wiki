@@ -18,6 +18,7 @@
   - [Images and animations](https://github.com/somia/ninchat-sdk-android/wiki/Images-and-animations)
   - [Colors](https://github.com/somia/ninchat-sdk-android/wiki/Color)
   - [Ninchat chat input / command line](https://github.com/somia/ninchat-sdk-android/wiki/Chat-input---command-view)
+  - [Meta message](https://github.com/somia/ninchat-sdk-android/wiki/Meta-message)
 - [Example Integration ](https://github.com/somia/ninchat-sdk-android/wiki/Example-Integration(s))
 - [Building the Go library](https://github.com/somia/ninchat-sdk-android/wiki/Building-the-Go-library)
 - [Building SDK .aar](https://github.com/somia/ninchat-sdk-android/wiki/Building-SDK-.aar)
