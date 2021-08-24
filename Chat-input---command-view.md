@@ -9,9 +9,13 @@
       * `ninchat_color_chat_command_input_background`
     * Border color. Android `color`  resource
       * `ninchat_color_chat_command_input_border`
+  * **Chat input divider**. Android `drawable` resource
+    * `ninchat_chat_command_input_divider`
   * **Input text color**. Android `color`  resource
     * `ninchat_color_chat_command_input_text`
   * **Placeholder text color**.  Android `color`  resource
     * `ninchat_color_chat_command_input_text_placeholder`
+  * **Divider text color**.  Android `color`  resource
+    * `ninchat_color_chat_command_input_divider`
   * **Placeholder text**. Ninchat SDK uses a default placeholder. If we want to override the placeholder text we can also do it by overriding the following resources.  Android `string`  resource
     * `ninchat_chat_command_input_text_placeholder_string`
