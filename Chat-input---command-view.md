@@ -9,7 +9,7 @@
       * `ninchat_color_chat_command_input_background`
     * Border color. Android `color`  resource
       * `ninchat_color_chat_command_input_border`
-  * **Chat input divider**. Android `drawable` resource
+  * **Chat input divider**. Android `drawable` resource. Default is transparent
     * `ninchat_chat_command_input_divider`
   * **Input text color**. Android `color`  resource
     * `ninchat_color_chat_command_input_text`
