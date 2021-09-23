@@ -17,10 +17,11 @@
 * [Overriding SDK assets](https://github.com/somia/ninchat-sdk-android/wiki/Overriding-SDK-assets)
   - [Images and animations](https://github.com/somia/ninchat-sdk-android/wiki/Images-and-animations)
   - [Colors](https://github.com/somia/ninchat-sdk-android/wiki/Color)
-  - [Ninchat chat input / command line](https://github.com/somia/ninchat-sdk-android/wiki/Chat-input---command-view)
-  - [Meta message](https://github.com/somia/ninchat-sdk-android/wiki/Meta-message)
-  - [Bot View](https://github.com/somia/ninchat-sdk-android/wiki/Bot-view)
-  - Ninchat Questionnaire
+  - Command / Chat view elements
+    - [Ninchat chat input / command line](https://github.com/somia/ninchat-sdk-android/wiki/Chat-input---command-view)
+    - [Meta message](https://github.com/somia/ninchat-sdk-android/wiki/Meta-message)
+  - Questionnaire
+    - [Bot View](https://github.com/somia/ninchat-sdk-android/wiki/Bot-view)
     - [Text view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Text-view)
     - [Dropdown view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Dropdown-view)
     - [Checkbox view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Checkbox-view)
