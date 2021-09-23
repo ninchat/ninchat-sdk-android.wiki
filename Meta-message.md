@@ -1,35 +1,19 @@
-* [Home](https://github.com/somia/ninchat-sdk-android/wiki)
-* [Installation](https://github.com/somia/ninchat-sdk-android/wiki/Installation)
-* [How to integrate the SDK](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK)
-  - [Creating the API client](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#creating-the-api-client)
-    - [NinchatConfiguration](https://github.com/somia/ninchat-sdk-android/wiki/NinchatConfiguration)
-      - [Add one time session bound user name](https://github.com/somia/ninchat-sdk-android/wiki/NinchatConfiguration#add-one-time-session-bound-user-name)
-      - [Provide session bound custom chat background](https://github.com/somia/ninchat-sdk-android/wiki/NinchatConfiguration#provide-session-bound-custom-chat-background)
-    - [NinchatSDKEventListener](https://github.com/somia/ninchat-sdk-android/wiki/NinchatSDKEventListener)
-    - [NinchatSDKLogListener](https://github.com/somia/ninchat-sdk-android/wiki/NinchatSDKLogListener)
-    - [Resume a session](https://github.com/somia/ninchat-sdk-android/wiki/Resume-a-session)
-    - [Set preferred Environment](https://github.com/somia/ninchat-sdk-android/wiki/Set-preferred-Environment)
-  - [Starting the API client](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#starting-the-api-client)
-    - [Optional parameters](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#optional-parameters)
-      - [With Metadata](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#with_metadata)
-      - [With Queue](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#with_queue)
-    - [Low-level API access](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#low-level-api-access)
-* [Overriding SDK assets](https://github.com/somia/ninchat-sdk-android/wiki/Overriding-SDK-assets)
-  - [Images and animations](https://github.com/somia/ninchat-sdk-android/wiki/Images-and-animations)
-  - [Colors](https://github.com/somia/ninchat-sdk-android/wiki/Color)
-  - Command / Chat view elements
-    - [Ninchat chat input / command line](https://github.com/somia/ninchat-sdk-android/wiki/Chat-input---command-view)
-    - [Meta message](https://github.com/somia/ninchat-sdk-android/wiki/Meta-message)
-  - Questionnaire
-    - [Bot View](https://github.com/somia/ninchat-sdk-android/wiki/Bot-view)
-    - [Text view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Text-view)
-    - [Dropdown view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Dropdown-view)
-    - [Checkbox view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Checkbox-view)
-    - [Radio element view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-radio-element-view)
-    - [Input field](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Input-field)
-    - [Label view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Label-view)
-* [Example Integration ](https://github.com/somia/ninchat-sdk-android/wiki/Example-Integration(s))
-* [Building the Go library](https://github.com/somia/ninchat-sdk-android/wiki/Building-the-Go-library)
-* [Building SDK .aar](https://github.com/somia/ninchat-sdk-android/wiki/Building-SDK-.aar)
-* [Contact Us](https://github.com/somia/ninchat-sdk-android/wiki/Contact)
+##### Ninchat SDK shows meta or info messages in the different use cases. For example, when a chat starts or ends it shows info/meta messages. Using these mention resource(s), an integration can change the view according to their design spec
 
+* Meta uses a background style and text info style component. It is an android  `style` resource
+  * Background of the meta messages. 
+    * `NinchatTheme.Backlog.Info` 
+  * Text and icon style of the meta messages
+    *  `NinchatTheme.Backlog.Info.Text`
+* Or we can use part of the style components to change partial view components
+  * **Background** of the info message component. Android `drawable`  resource
+    * `ninchat_chat_info`
+    * Border color. Android `color`  resource
+      * `ninchat_color_chat_info_border`
+  * **Text color**. Android `color`  resource
+    * `ninchat_color_info_text`
+  * **Message icon**.  Android `drawable`  resource
+    * `ninchat_icon_chat_info_icon`
+  * **Position of the meta message**. Ninchat SDK places the meta message at the centre by default. Android `string` resource
+    * `ninchat_chat_info_text_align` 
+      * You can use it to set the alignment of the meta message(s). For example, we can put `ninchat_chat_info_text_align` value to **start**, and the icon and text will be then **align to start**
