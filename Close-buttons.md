@@ -1,7 +1,7 @@
 
 
 * Close button in backlog / chat view
-* Close button in in-queueing view
+* <a name="in_queue_close_button"></a> Close button in in-queueing view
   * It is using the following style. We can extend or override the following style component and have our custom view. It is an android style resource. _It also shares the same resource with the close button in chat view_
     - `NinchatTheme.Button.Close.Chat`
   * Or we can use part of the style components to change partial view components
