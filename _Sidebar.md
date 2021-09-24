@@ -17,6 +17,8 @@
 * [Overriding SDK assets](https://github.com/somia/ninchat-sdk-android/wiki/Overriding-SDK-assets)
   - [Images and animations](https://github.com/somia/ninchat-sdk-android/wiki/Images-and-animations)
   - [Colors](https://github.com/somia/ninchat-sdk-android/wiki/Color)
+  - In Queue view element
+    - [In Queue view element](https://github.com/somia/ninchat-sdk-android/wiki/In-Queue-view-element)
   - Command / Chat view elements
     - [Ninchat chat input / command line](https://github.com/somia/ninchat-sdk-android/wiki/Chat-input---command-view)
     - [Meta message](https://github.com/somia/ninchat-sdk-android/wiki/Meta-message)
