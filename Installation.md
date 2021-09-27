@@ -6,7 +6,7 @@
     ```
 2. Then we need to add the following dependency to the project dependencies
     ```shell
-    implementation 'com.ninchat:sdk:0.8.8'
+    implementation 'com.ninchat:sdk:0.10.0'
     ```
 
 
