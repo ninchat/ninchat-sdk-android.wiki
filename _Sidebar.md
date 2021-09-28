@@ -35,7 +35,7 @@
       - [Input field](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Input-field)
       - [Label view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Label-view)
     - Close buttons
-      - [Close buttons](https://github.com/somia/ninchat-sdk-android/wiki/Close-buttons)
+      - [Buttons](https://github.com/somia/ninchat-sdk-android/wiki/Close-buttons)
   - [Example Integration ](https://github.com/somia/ninchat-sdk-android/wiki/Example-Integration(s))
   - [Building the Go library](https://github.com/somia/ninchat-sdk-android/wiki/Building-the-Go-library)
   - [Building SDK .aar](https://github.com/somia/ninchat-sdk-android/wiki/Building-SDK-.aar)
