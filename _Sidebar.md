@@ -26,6 +26,9 @@
     - [Meta message](https://github.com/somia/ninchat-sdk-android/wiki/Meta-message)
   - Review / Rating view
     - [Review / Rating view](https://github.com/somia/ninchat-sdk-android/wiki/Review-Rating-view)
+  - Dialogue(s)
+    - Close chat
+    - Video call consent
   - Questionnaire
     - [Bot View](https://github.com/somia/ninchat-sdk-android/wiki/Bot-view)
     - [Text view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Text-view)
