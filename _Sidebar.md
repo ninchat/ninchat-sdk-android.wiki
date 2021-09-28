@@ -34,6 +34,7 @@
     - [Radio element view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-radio-element-view)
     - [Input field](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Input-field)
     - [Label view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Label-view)
+    - [Navigation buttons](https://github.com/somia/ninchat-sdk-android/wiki/Next-and-previous-buttons)
   - Buttons
     - [Close Buttons](https://github.com/somia/ninchat-sdk-android/wiki/Close-buttons)
     - [Next and previous buttons](https://github.com/somia/ninchat-sdk-android/wiki/Next-and-previous-buttons)
