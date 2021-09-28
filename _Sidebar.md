@@ -24,6 +24,8 @@
     - Command / Chat view elements
       - [Ninchat chat input / command line](https://github.com/somia/ninchat-sdk-android/wiki/Chat-input---command-view)
       - [Meta message](https://github.com/somia/ninchat-sdk-android/wiki/Meta-message)
+    - Review / Rating view
+      - [Review / Rating view](https://github.com/somia/ninchat-sdk-android/wiki/Review-Rating-view)
     - Questionnaire
       - [Bot View](https://github.com/somia/ninchat-sdk-android/wiki/Bot-view)
       - [Text view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Text-view)
