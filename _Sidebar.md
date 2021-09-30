@@ -29,6 +29,8 @@
   - Dialogue(s)
     - [Close chat](https://github.com/somia/ninchat-sdk-android/wiki/Close-chat-dialogue)
     - [Video call consent](https://github.com/somia/ninchat-sdk-android/wiki/Video-call-consent)
+  - Titlebar
+    - [Ninchat Titlebar](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-titlebar)
   - Questionnaire
     - [Bot View](https://github.com/somia/ninchat-sdk-android/wiki/Bot-view)
     - [Text view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Text-view)
@@ -45,3 +47,4 @@
 - [Building the Go library](https://github.com/somia/ninchat-sdk-android/wiki/Building-the-Go-library)
 - [Building SDK .aar](https://github.com/somia/ninchat-sdk-android/wiki/Building-SDK-.aar)
 - [Contact Us](https://github.com/somia/ninchat-sdk-android/wiki/Contact)
+
