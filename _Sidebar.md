@@ -42,8 +42,8 @@
     - [Agent message timestamp](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#agent-message-timestamp)
     - [User name](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#user-name)
     - [User message timestamps](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#user-name)
-    - [Chat bubble](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#chat-bubble). Must be a scalable image, like a [9-patch image,](https://developer.android.com/studio/write/draw9patch) as it needs to stretch.
-    - [Chat bubble repeated](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#chat-bubble-repeated) . Must be a scalable image, like a [9-patch image,](https://developer.android.com/studio/write/draw9patch) as it needs to stretch.
+    - [Chat bubble](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#chat-bubble)
+    - [Chat bubble repeated](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#chat-bubble-repeated)
   - Review / Rating view
     - [Review / Rating view](https://github.com/somia/ninchat-sdk-android/wiki/Review-Rating-view)
   - Dialogue(s)
