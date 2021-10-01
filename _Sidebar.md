@@ -24,6 +24,29 @@
   - Command / Chat view elements
     - [Ninchat chat input / command line](https://github.com/somia/ninchat-sdk-android/wiki/Chat-input---command-view)
     - [Meta message](https://github.com/somia/ninchat-sdk-android/wiki/Meta-message)
+    - [Video view](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view)
+      - [Video view main](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#video-view-main)
+      - [Video view mini](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#video-view-mini)
+      - [Toggle Buttons](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#toggle-buttons)
+        - [Full screen view](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#toggle-full-screen-video-view)
+        - [Audio](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#toggle-audio-view)
+        - [Microphone](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#toggle-microphone-view) 
+        - [Video](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#toggle-camera-view)
+      - [Hangup button](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#hangup-button)
+    - [Start video chat](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#start-video-chat) 
+    - [Add attachment](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#attach-files)
+    - [Send message button](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#send-message-button)
+    - Multiple choice button
+    - Agent name
+    - Agent message timestamp
+    - User name
+    - User message timestamps
+    - Chat bubble
+      - Left / Agent
+      - Right / User
+    - Chat bubble repeated
+      - Left / Agent
+      - Right / User
   - Review / Rating view
     - [Review / Rating view](https://github.com/somia/ninchat-sdk-android/wiki/Review-Rating-view)
   - Dialogue(s)
@@ -43,8 +66,8 @@
   - Buttons
     - [Close Buttons](https://github.com/somia/ninchat-sdk-android/wiki/Close-buttons)
     - [Next and previous buttons](https://github.com/somia/ninchat-sdk-android/wiki/Next-and-previous-buttons)
+    - [Send message](https://github.com/somia/ninchat-sdk-android/wiki/Send-message-button) 
 - [Example Integration ](https://github.com/somia/ninchat-sdk-android/wiki/Example-Integration(s))
 - [Building the Go library](https://github.com/somia/ninchat-sdk-android/wiki/Building-the-Go-library)
 - [Building SDK .aar](https://github.com/somia/ninchat-sdk-android/wiki/Building-SDK-.aar)
 - [Contact Us](https://github.com/somia/ninchat-sdk-android/wiki/Contact)
-
