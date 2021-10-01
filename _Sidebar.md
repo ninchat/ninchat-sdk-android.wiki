@@ -15,8 +15,9 @@
       - [With Queue](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#with_queue)
     - [Low-level API access](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#low-level-api-access)
 - [Overriding SDK assets](https://github.com/somia/ninchat-sdk-android/wiki/Overriding-SDK-assets)
-  - [Images and animations](https://github.com/somia/ninchat-sdk-android/wiki/Images-and-animations)
-  - [Colors](https://github.com/somia/ninchat-sdk-android/wiki/Color)
+  - Old resources doc ( < SDK 0.10.0 )
+    - [Images and animations](https://github.com/somia/ninchat-sdk-android/wiki/Images-and-animations)
+    - [Colors](https://github.com/somia/ninchat-sdk-android/wiki/Color)
   - Queue list view
     - [Queue list view](https://github.com/somia/ninchat-sdk-android/wiki/Queue-list-view)
   - In Queue view element
@@ -36,17 +37,13 @@
     - [Start video chat](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#start-video-chat) 
     - [Add attachment](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#attach-files)
     - [Send message button](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#send-message-button)
-    - Multiple choice button
-    - Agent name
-    - Agent message timestamp
-    - User name
-    - User message timestamps
-    - Chat bubble
-      - Left / Agent
-      - Right / User
-    - Chat bubble repeated
-      - Left / Agent
-      - Right / User
+    - [Multiple choice button](https://github.com/somia/ninchat-sdk-android/wiki/Multiple-choice-buttons) 
+    - [Agent name](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#agent-name)
+    - [Agent message timestamp](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#agent-message-timestamp)
+    - [User name](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#user-name)
+    - [User message timestamps](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#user-name)
+    - [Chat bubble](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#chat-bubble). Must be a scalable image, like a [9-patch image,](https://developer.android.com/studio/write/draw9patch) as it needs to stretch.
+    - [Chat bubble repeated](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#chat-bubble-repeated) . Must be a scalable image, like a [9-patch image,](https://developer.android.com/studio/write/draw9patch) as it needs to stretch.
   - Review / Rating view
     - [Review / Rating view](https://github.com/somia/ninchat-sdk-android/wiki/Review-Rating-view)
   - Dialogue(s)
@@ -71,3 +68,4 @@
 - [Building the Go library](https://github.com/somia/ninchat-sdk-android/wiki/Building-the-Go-library)
 - [Building SDK .aar](https://github.com/somia/ninchat-sdk-android/wiki/Building-SDK-.aar)
 - [Contact Us](https://github.com/somia/ninchat-sdk-android/wiki/Contact)
+
