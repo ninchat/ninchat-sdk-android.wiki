@@ -2,14 +2,14 @@
 
 ##### Video view main.
 
-​	Here the video of the remote participant will be shown.
+Here the video of the remote participant will be shown.
 
 - It has a full width and fixed height. We can only change the height of this view
   - `ninchat_chat_activity_video_view_height`  Android `dimen` resource
 
 ##### Video view mini.
 
-​	Here the video of the local participant ( own video ) will be shown.
+Here the video of the local participant ( own video ) will be shown.
 
 - Width
   - `ninchat_chat_activity_pip_video_width` Android `dimen` resource
@@ -21,7 +21,7 @@
 - ###### Toggle full screen video view. 
 
   -  An image resource that use android `drawable` resource as `android:src`
-    - `ninchat_icon_video_toggle_full`
+     - `ninchat_icon_video_toggle_full`
 
 - ###### Toggle Audio view
 
@@ -63,7 +63,45 @@
 
   - [Send button](https://github.com/somia/ninchat-sdk-android/wiki/Send-message-button)
 
-  
+##### Agent name
 
-​	
+- Shows the current agent name.
+  - **Text color**. And android `color`resource
+    - `ninchat_color_chat_name`
+
+##### Agent message timestamp
+
+- Shows the message time. 
+  - **Text color**. And android `color`resource
+    - `ninchat_color_chat_timestamp`
+
+##### User name
+
+- Shows the current user
+  - **Text color**. And android `color`resource
+    - `ninchat_color_chat_name`
+
+##### User message timestamps
+
+- Shows the message time. 
+  - **Text color**. And android `color`resource
+    - `ninchat_color_chat_timestamp`
+
+##### Chat bubble. 
+
+Must be a scalable image, like a [9-patch image,](https://developer.android.com/studio/write/draw9patch) as it needs to stretch.
+
+- Left / Agent. Android `drawable` resource
+  - `ninchat_chat_bubble_left` 
+- Right / User. Android `drawable` resource
+  - `ninchat_chat_bubble_right`
+
+##### Chat bubble repeated.
+
+Must be a scalable image, like a [9-patch image](https://developer.android.com/studio/write/draw9patch), as it needs to stretch.
+
+- Left / Agent.  Android `drawable` resource
+  - `ninchat_chat_bubble_left_repeated`
+- Right / User
+  - `ninchat_chat_bubble_right_repeated`
 
