@@ -23,10 +23,12 @@
         - `ninchat_chat_secondary_button`
       - **Text color**. Android `color` resource
         - `ninchat_color_button_secondary_text`
+  - **Queue list**
+    - Each item of the queue list use the following `style`component. We can extend or override the following style component and have our custom queue item view.
+      - `NinchatTheme.Button.Queue.Item` . It extends `NinchatTheme.Button` style as the default style.
 - Bottom part
   - We can set Message of the day ( motd ) from site config and it will be shown in this view. It also support markup syntax
     - **Background color**. Background of the lower part. Android `color` resource
       - `ninchat_color_background_bottom`
     - **Text color** Android `color` resource
       - `ninchat_color_text_bottom`
-
