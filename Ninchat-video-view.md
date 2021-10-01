@@ -1,71 +1,106 @@
-- [Home](https://github.com/somia/ninchat-sdk-android/wiki)
-- [Installation](https://github.com/somia/ninchat-sdk-android/wiki/Installation)
-- [How to integrate the SDK](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK)
-  - [Creating the API client](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#creating-the-api-client)
-    - [NinchatConfiguration](https://github.com/somia/ninchat-sdk-android/wiki/NinchatConfiguration)
-      - [Add one time session bound user name](https://github.com/somia/ninchat-sdk-android/wiki/NinchatConfiguration#add-one-time-session-bound-user-name)
-      - [Provide session bound custom chat background](https://github.com/somia/ninchat-sdk-android/wiki/NinchatConfiguration#provide-session-bound-custom-chat-background)
-    - [NinchatSDKEventListener](https://github.com/somia/ninchat-sdk-android/wiki/NinchatSDKEventListener)
-    - [NinchatSDKLogListener](https://github.com/somia/ninchat-sdk-android/wiki/NinchatSDKLogListener)
-    - [Resume a session](https://github.com/somia/ninchat-sdk-android/wiki/Resume-a-session)
-    - [Set preferred Environment](https://github.com/somia/ninchat-sdk-android/wiki/Set-preferred-Environment)
-  - [Starting the API client](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#starting-the-api-client)
-    - [Optional parameters](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#optional-parameters)
-      - [With Metadata](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#with_metadata)
-      - [With Queue](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#with_queue)
-    - [Low-level API access](https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK#low-level-api-access)
-- [Overriding SDK assets](https://github.com/somia/ninchat-sdk-android/wiki/Overriding-SDK-assets)
-  - Old resources doc ( < SDK 0.10.0 )
-    - [Images and animations](https://github.com/somia/ninchat-sdk-android/wiki/Images-and-animations)
-    - [Colors](https://github.com/somia/ninchat-sdk-android/wiki/Color)
-  - Queue list view
-    - [Queue list view](https://github.com/somia/ninchat-sdk-android/wiki/Queue-list-view)
-  - In Queue view element
-    - [In Queue view element](https://github.com/somia/ninchat-sdk-android/wiki/In-Queue-view-element)
-  - Command / Chat view elements
-    - [Ninchat chat input / command line](https://github.com/somia/ninchat-sdk-android/wiki/Chat-input---command-view)
-    - [Meta message](https://github.com/somia/ninchat-sdk-android/wiki/Meta-message)
-    - [Video view](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view)
-      - [Video view main](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#video-view-main)
-      - [Video view mini](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#video-view-mini)
-      - [Toggle Buttons](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#toggle-buttons)
-        - [Full screen view](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#toggle-full-screen-video-view)
-        - [Audio](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#toggle-audio-view)
-        - [Microphone](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#toggle-microphone-view) 
-        - [Video](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#toggle-camera-view)
-      - [Hangup button](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#hangup-button)
-    - [Start video chat](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#start-video-chat) 
-    - [Add attachment](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#attach-files)
-    - [Send message button](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#send-message-button)
-    - [Multiple choice button](https://github.com/somia/ninchat-sdk-android/wiki/Multiple-choice-buttons) 
-    - [Agent name](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#agent-name)
-    - [Agent message timestamp](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#agent-message-timestamp)
-    - [User name](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#user-name)
-    - [User message timestamps](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#user-name)
-    - [Chat bubble](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#chat-bubble). Must be a scalable image, like a [9-patch image,](https://developer.android.com/studio/write/draw9patch) as it needs to stretch.
-    - [Chat bubble repeated](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#chat-bubble-repeated) . Must be a scalable image, like a [9-patch image,](https://developer.android.com/studio/write/draw9patch) as it needs to stretch.
-  - Review / Rating view
-    - [Review / Rating view](https://github.com/somia/ninchat-sdk-android/wiki/Review-Rating-view)
-  - Dialogue(s)
-    - [Close chat](https://github.com/somia/ninchat-sdk-android/wiki/Close-chat-dialogue)
-    - [Video call consent](https://github.com/somia/ninchat-sdk-android/wiki/Video-call-consent)
-  - Titlebar
-    - [Ninchat Titlebar](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-titlebar)
-  - Questionnaire
-    - [Bot View](https://github.com/somia/ninchat-sdk-android/wiki/Bot-view)
-    - [Text view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Text-view)
-    - [Dropdown view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Dropdown-view)
-    - [Checkbox view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Checkbox-view)
-    - [Radio element view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-radio-element-view)
-    - [Input field](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Input-field)
-    - [Label view](https://github.com/somia/ninchat-sdk-android/wiki/Questionnaire-Label-view)
-    - [Navigation buttons](https://github.com/somia/ninchat-sdk-android/wiki/Next-and-previous-buttons)
-  - Buttons
-    - [Close Buttons](https://github.com/somia/ninchat-sdk-android/wiki/Close-buttons)
-    - [Next and previous buttons](https://github.com/somia/ninchat-sdk-android/wiki/Next-and-previous-buttons)
-    - [Send message](https://github.com/somia/ninchat-sdk-android/wiki/Send-message-button) 
-- [Example Integration ](https://github.com/somia/ninchat-sdk-android/wiki/Example-Integration(s))
-- [Building the Go library](https://github.com/somia/ninchat-sdk-android/wiki/Building-the-Go-library)
-- [Building SDK .aar](https://github.com/somia/ninchat-sdk-android/wiki/Building-SDK-.aar)
-- [Contact Us](https://github.com/somia/ninchat-sdk-android/wiki/Contact)
+##### Ninchat video view is where the real-time video of the user(s) is shown.  Using these mention resource(s), an integration can change the view according to their design spec 
 
+##### Video view main.
+
+Here the video of the remote participant will be shown.
+
+- It has a full width and fixed height. We can only change the height of this view
+  - `ninchat_chat_activity_video_view_height`  Android `dimen` resource
+
+##### Video view mini.
+
+Here the video of the local participant ( own video ) will be shown.
+
+- Width
+  - `ninchat_chat_activity_pip_video_width` Android `dimen` resource
+- Height
+  - `ninchat_chat_activity_pip_video_height` Android `dimen` resource
+
+##### Toggle Buttons
+
+- ###### Toggle full screen video view. 
+
+  -  An image resource that use android `drawable` resource as `android:src`
+     - `ninchat_icon_video_toggle_full`
+
+- ###### Toggle Audio view
+
+  - An image resource that use android `drawable` resource as `android:src`
+    - `ninchat_icon_video_sound_on`
+
+- ###### Toggle microphone view
+
+  - An image resource that use android `drawable` resource as `android:src`
+    - `ninchat_icon_video_microphone_on`
+
+- ###### Toggle camera view
+
+  - An image resource that use android `drawable` resource as `android:src`
+    - `ninchat_icon_video_camera_on`
+
+##### Hangup button
+
+- An image resource that use android `drawable` resource as `android:src`
+  - `ninchat_icon_video_hangup`
+
+##### Start video chat
+
+- An image resource that use android `drawable` resource as `android:src`
+  - `ninchat_icon_textarea_camera`
+
+##### Attach file(s)
+
+- An image resource that use android `drawable` resource as `android:src`
+  - `ninchat_icon_textarea_attachment`
+
+##### Send message button
+
+- Image/icon button . Will show if enabled from siteconfig
+
+  - `ninchat_icon_textarea_submit_button`
+
+- Text button . Default. Only shows when image/icon button is not set
+
+  - [Send button](https://github.com/somia/ninchat-sdk-android/wiki/Send-message-button)
+
+##### Agent name
+
+- Shows the current agent name.
+  - **Text color**. And android `color`resource
+    - `ninchat_color_chat_name`
+
+##### Agent message timestamp
+
+- Shows the message time. 
+  - **Text color**. And android `color`resource
+    - `ninchat_color_chat_timestamp`
+
+##### User name
+
+- Shows the current user
+  - **Text color**. And android `color`resource
+    - `ninchat_color_chat_name`
+
+##### User message timestamps
+
+- Shows the message time. 
+  - **Text color**. And android `color`resource
+    - `ninchat_color_chat_timestamp`
+
+##### Chat bubble. 
+
+Must be a scalable image, like a [9-patch image,](https://developer.android.com/studio/write/draw9patch) as it needs to stretch.
+
+- Left / Agent. Android `drawable` resource
+  - `ninchat_chat_bubble_left` 
+- Right / User. Android `drawable` resource
+  - `ninchat_chat_bubble_right`
+
+##### Chat bubble repeated.
+
+Must be a scalable image, like a [9-patch image](https://developer.android.com/studio/write/draw9patch), as it needs to stretch.
+
+- Left / Agent.  Android `drawable` resource
+  - `ninchat_chat_bubble_left_repeated`
+- Right / User
+  - `ninchat_chat_bubble_right_repeated`
