@@ -36,7 +36,7 @@
 
 - ##### EventBus (3.2.0)
 
-  > Copyright (C) 2012-2021 Markus Junginger, greenrobot (https://greenrobot.org). 
+  > Copyright (C) 2012-2021 Markus Junginger, greenrobot (https://greenrobot.org/). 
   >
   > EventBus binaries and source code can be used according to the Apache License, Version 2.0.
 
@@ -100,10 +100,20 @@
 
   - https://github.com/robolectric/robolectric/blob/master/LICENSE
 
+- ##### Kotlin-stdlib-jdk8 (1.4.0)
+
+  > Distributed under the terms of the Apache License (Version 2.0)
+
+  - https://github.com/JetBrains/kotlin/blob/master/license/LICENSE.txt
+
+- ##### JUnit ( 4.12 )
+
+  > Eclipse Public License 1.0
+
+  - https://junit.org/junit4/license.html
+
 - ##### EspressoCore ( 3.3.0 )
 
   > Copyright © 20xx The Android Open Source Project
 
   - https://source.android.com/setup/start/licenses
-
-
