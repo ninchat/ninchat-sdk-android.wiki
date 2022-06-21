@@ -68,4 +68,5 @@
 - [Building the Go library](https://github.com/somia/ninchat-sdk-android/wiki/Building-the-Go-library)
 - [Building SDK .aar](https://github.com/somia/ninchat-sdk-android/wiki/Building-SDK-.aar)
 - [Contact Us](https://github.com/somia/ninchat-sdk-android/wiki/Contact)
+- [Licenses](https://github.com/somia/ninchat-sdk-android/wiki/Licenses)
 
