@@ -1,4 +1,4 @@
-#### Ninchat group video chat SDK provides real-time multiparty video conferencing for Android applications.
+##### Ninchat group video chat SDK provides real-time multiparty video conferencing for Android applications.
 
 #### Join Meeting View
 
@@ -46,3 +46,17 @@ A long description of the meeting. The description text comes from the site conf
 - `NinchatTheme.Conference.DescriptionText`
 - You can also change individual attributes:
     - Text Size: Android `dimen` resource `ninchat_conference_description_text_size`. Default: `15dp`
+
+
+#### Toggle Button in titlebar
+The Toggle Chat View allows users to switch between chat and video views. It is only visible when we are in ongoing video call. It uses the `NinchatTheme.MultiChoice` style component. Customize the following UI elements:
+
+##### Background
+
+Set the background of the toggle button. Android `drawable` resource
+- `ninchat_chat_secondary_button`
+
+##### Icon
+
+Set the icon for the toggle button. Android `drawable` resource
+- `ninchat_icon_toggle_chat_bubble`
