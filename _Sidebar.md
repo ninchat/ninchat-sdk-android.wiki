@@ -34,6 +34,9 @@
         - [Microphone](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#toggle-microphone-view) 
         - [Video](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#toggle-camera-view)
       - [Hangup button](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#hangup-button)
+    - [Ninchat group video chat](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-group-video-chat)
+      - [Join Meeting view](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-group-video-chat#join-meeting-view)
+      - [Toggle chat view in Titlebar](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-group-video-chat#toggle-button-in-titlebar)
     - [Start video chat](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#start-video-chat) 
     - [Add attachment](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#attach-files)
     - [Send message button](https://github.com/somia/ninchat-sdk-android/wiki/Ninchat-video-view#send-message-button)
@@ -69,4 +72,3 @@
 - [Building SDK .aar](https://github.com/somia/ninchat-sdk-android/wiki/Building-SDK-.aar)
 - [Contact Us](https://github.com/somia/ninchat-sdk-android/wiki/Contact)
 - [Licenses](https://github.com/somia/ninchat-sdk-android/wiki/Licenses)
-
