@@ -6,14 +6,12 @@
    ```
 2. Then we need to add the following dependency to the project dependencies
     ```shell
-      implementation ("com.ninchat:sdk:0.15.1") {
-          transitive true
-      }
+      implementation ("com.ninchat:sdk:0.16.2")
     ```
 
-##### Notes
+##### Notes ( This is no longer valid and needed for SDK 0.16.2 and upward )
 
-We will be encountering multiple dex issue if the host app and SDK use same libraries. List of react-native libraries that SDK depends on are
+If we are using v0.15.1, we will be encountering multiple dex issue if the host app and SDK use same react-native libraries. List of react-native libraries that SDK depends on are. 
 
   ```shell
   "@react-native-async-storage/async-storage": "1.17.3",
