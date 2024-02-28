@@ -19,3 +19,5 @@
     * `ninchat_color_chat_command_input_divider`
   * **Placeholder text**. Ninchat SDK uses a default placeholder. If we want to override the placeholder text we can also do it by overriding the following resources.  Android `string`  resource
     * `ninchat_chat_command_input_text_placeholder_string`
+  * **Chat Text AutoLink**. Ninchat SDK provides automatic linking functionality for various types of content to enhance user interaction within chat texts. It supports `web`, `email`, `phone`, `map` and `all`. We can enable multiple content by separating them with a `|`. For example, `web|email` will enable autolink for `web` and `email` We can modify them by following resources. Android `string` resource
+    * `ninchat_autolink_attributes`. ( default: `all` )
