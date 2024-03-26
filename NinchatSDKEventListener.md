@@ -17,5 +17,10 @@ private val eventListener: NinchatSDKEventListener = object : NinchatSDKEventLis
         override fun onEvent(params: Props, payload: Payload) {
             Log.d("On Event >>", params.toString())
         }
+
+        // From SDK 0.17.1
+        override fun onActivityDropped() {
+            Log.e(">>", "activity dropped")
+        }
     }
 ```
