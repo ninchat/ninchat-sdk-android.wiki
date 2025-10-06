@@ -1,7 +1,7 @@
 1. We need to add the following maven repository to the project dependency repositories
    ```shell
      maven {
-         url "https://raw.github.com/somia/ninchat-sdk-android/master"
+         url "https://raw.githubusercontent.com/somia/ninchat-sdk-android/master"
      }
    ```
 2. Then we need to add the following dependency to the project dependencies
