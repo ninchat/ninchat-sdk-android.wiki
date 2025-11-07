@@ -49,9 +49,11 @@ implementation ("com.ninchat:sdk:0.15.1") {
 ```
 
 
-*Current SDK Support Android **API level 23 or higher*** 
+##### Current SDK Support Android **API level 23 or higher
 
 - [More about the API level and code name](https://source.android.com/setup/start/build-numbers)
+
+##### Starting from v0.19.2 we have removed our legacy video call feature in favor of enhanced group call feature
 
 <p align='right'>
   <a align="right" width=100 height=100 href="https://github.com/somia/ninchat-sdk-android/wiki/How-to-integrate-the-SDK"> Next </a>
